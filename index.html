@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MERN Intern Assignment</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <style>
+        .gradient-bg {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+        .transition-all {
+            transition: all 0.3s ease;
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <div id="app" class="min-h-screen flex flex-col">
+        <!-- Navigation -->
+        <nav class="gradient-bg text-white shadow-lg">
+            <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+                <a href="#" class="text-2xl font-bold flex items-center">
+                    <i data-feather="book" class="mr-2"></i>
+                    MERN Academy
+                </a>
+                <div class="hidden md:flex space-x-6">
+                    <a href="#features" class="hover:text-gray-200 transition-all">Features</a>
+                    <a href="#about" class="hover:text-gray-200 transition-all">About</a>
+                </div>
+                <div class="flex space-x-4">
+                    <a href="login.html" class="px-4 py-2 rounded-md bg-white text-indigo-600 font-medium hover:bg-gray-100 transition-all">Login</a>
+                    <a href="signup.html" class="px-4 py-2 rounded-md bg-indigo-700 text-white font-medium hover:bg-indigo-800 transition-all">Sign Up</a>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Hero Section -->
+        <section class="gradient-bg text-white py-20">
+            <div class="container mx-auto px-4 flex flex-col md:flex-row items-center">
+                <div class="md:w-1/2 mb-10 md:mb-0" data-aos="fade-right">
+                    <h1 class="text-4xl md:text-5xl font-bold mb-4">MERN Stack Intern Assignment</h1>
+                    <p class="text-xl mb-8">A complete solution for authentication, role-based access, and dashboard CRUD operations.</p>
+                    <div class="flex space-x-4">
+                        <a href="signup.html" class="px-6 py-3 rounded-md bg-white text-indigo-600 font-medium hover:bg-gray-100 transition-all">Get Started</a>
+                        <a href="#features" class="px-6 py-3 rounded-md bg-indigo-700 text-white font-medium hover:bg-indigo-800 transition-all">Learn More</a>
+                    </div>
+                </div>
+                <div class="md:w-1/2" data-aos="fade-left">
+                    <img src="http://static.photos/technology/640x360/1" alt="MERN Stack" class="rounded-lg shadow-xl">
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section id="features" class="py-16 bg-white">
+            <div class="container mx-auto px-4">
+                <h2 class="text-3xl font-bold text-center mb-12">Key Features</h2>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <div class="bg-gray-50 p-6 rounded-lg shadow-md card-hover transition-all" data-aos="fade-up">
+                        <div class="text-indigo-600 mb-4">
+                            <i data-feather="lock" class="w-10 h-10"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold mb-2">Secure Authentication</h3>
+                        <p class="text-gray-600">JWT authentication with bcrypt password hashing for maximum security.</p>
+                    </div>
+                    <div class="bg-gray-50 p-6 rounded-lg shadow-md card-hover transition-all" data-aos="fade-up" data-aos-delay="100">
+                        <div class="text-indigo-600 mb-4">
+                            <i data-feather="users" class="w-10 h-10"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold mb-2">Role-Based Access</h3>
+                        <p class="text-gray-600">Different dashboards for Admin and Student roles with appropriate permissions.</p>
+                    </div>
+                    <div class="bg-gray-50 p-6 rounded-lg shadow-md card-hover transition-all" data-aos="fade-up" data-aos-delay="200">
+                        <div class="text-indigo-600 mb-4">
+                            <i data-feather="database" class="w-10 h-10"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold mb-2">CRUD Operations</h3>
+                        <p class="text-gray-600">Full Create, Read, Update, Delete functionality for student records.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="py-16 bg-gray-50">
+            <div class="container mx-auto px-4">
+                <div class="flex flex-col md:flex-row items-center">
+                    <div class="md:w-1/2 mb-10 md:mb-0" data-aos="fade-right">
+                        <img src="http://static.photos/office/640x360/1" alt="About MERN" class="rounded-lg shadow-xl">
+                    </div>
+                    <div class="md:w-1/2 md:pl-12" data-aos="fade-left">
+                        <h2 class="text-3xl font-bold mb-6">About This Project</h2>
+                        <p class="text-gray-600 mb-4">This MERN stack application demonstrates essential skills for modern web development including:</p>
+                        <ul class="space-y-2 mb-6">
+                            <li class="flex items-start">
+                                <i data-feather="check" class="text-green-500 mr-2 mt-1"></i>
+                                <span>User authentication with JWT</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i data-feather="check" class="text-green-500 mr-2 mt-1"></i>
+                                <span>Role-based access control</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i data-feather="check" class="text-green-500 mr-2 mt-1"></i>
+                                <span>Protected routes and authorization</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i data-feather="check" class="text-green-500 mr-2 mt-1"></i>
+                                <span>Dashboard CRUD operations</span>
+                            </li>
+                        </ul>
+                        <a href="signup.html" class="px-6 py-3 rounded-md bg-indigo-600 text-white font-medium hover:bg-indigo-700 transition-all inline-block">Try It Now</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="gradient-bg text-white py-8">
+            <div class="container mx-auto px-4">
+                <div class="flex flex-col md:flex-row justify-between items-center">
+                    <div class="mb-4 md:mb-0">
+                        <a href="#" class="text-2xl font-bold flex items-center">
+                            <i data-feather="book" class="mr-2"></i>
+                            MERN Academy
+                        </a>
+                    </div>
+                    <div class="flex space-x-6">
+                        <a href="#" class="hover:text-gray-200 transition-all">Privacy Policy</a>
+                        <a href="#" class="hover:text-gray-200 transition-all">Terms of Service</a>
+                        <a href="#" class="hover:text-gray-200 transition-all">Contact</a>
+                    </div>
+                </div>
+                <div class="mt-6 text-center text-gray-300 text-sm">
+                    &copy; 2023 MERN Academy. All rights reserved.
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <script>
+        AOS.init({
+            duration: 800,
+            easing: 'ease-in-out',
+            once: true
+        });
+        feather.replace();
+    </script>
+</body>
+</html>
